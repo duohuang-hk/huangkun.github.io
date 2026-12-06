@@ -5,11 +5,11 @@
   "has_subscription": false,
   "reset_at": "2026-12-11T07:35:00+08:00",
   "reset_text": "12月11日 周五 07:35",
-  "reset_in_days": 4.32,
+  "reset_in_days": 4.19,
   "bonus_used_pct": 1.0,
   "bonus_tokens_left_b": 29.0,
   "bonus_tokens_left_text": "290亿+",
-  "updated_at": "2026-12-06T23:56:07.045728+08:00",
-  "updated_at_text": "12月6日 23:56",
+  "updated_at": "2026-12-07T02:56:09.267161+08:00",
+  "updated_at_text": "12月7日 02:56",
   "source": "muse-subscription-status"
 }
