@@ -1,7 +1,7 @@
 {
-  "load1": 0.25,
-  "load5": 0.22,
-  "load15": 0.26,
+  "load1": 0.14,
+  "load5": 0.2,
+  "load15": 0.25,
   "cores": 4,
   "mem_total_gb": 7.8,
   "mem_available_gb": 0.4,
@@ -12,8 +12,8 @@
   "disk_free_gb": 143,
   "disk_used_pct": 10.8,
   "workspace_gb": 53.7,
-  "uptime_hours": 0.4,
-  "updated_at": "2026-12-10T19:25:26.583835+08:00",
-  "updated_at_text": "12月10日 19:25",
+  "uptime_hours": 0.6,
+  "updated_at": "2026-12-10T19:35:24.978913+08:00",
+  "updated_at_text": "12月10日 19:35",
   "source": "muse-vm-status"
 }
