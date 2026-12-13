@@ -1,6 +1,6 @@
 {
-  "remaining_pct": 92,
-  "used_pct": 8,
+  "remaining_pct": 91,
+  "used_pct": 9,
   "plan": "free",
   "has_subscription": false,
   "reset_at": "2026-12-20T18:38:00+08:00",
@@ -9,8 +9,8 @@
   "bonus_used_pct": 0.0,
   "bonus_tokens_left_b": 31.0,
   "bonus_tokens_left_text": "310亿",
-  "updated_at": "2026-12-13T19:57:12.865700+08:00",
-  "updated_at_text": "12月13日 19:57",
+  "updated_at": "2026-12-13T20:06:34.515725+08:00",
+  "updated_at_text": "12月13日 20:06",
   "providers": [
     {
       "name": "GLM 智谱",
