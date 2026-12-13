@@ -9,21 +9,7 @@
   "bonus_used_pct": 0.0,
   "bonus_tokens_left_b": 31.0,
   "bonus_tokens_left_text": "310亿",
-  "updated_at": "2026-12-13T20:06:34.515725+08:00",
-  "updated_at_text": "12月13日 20:06",
-  "providers": [
-    {
-      "name": "GLM 智谱",
-      "text": "4.7-Flash永久免费 · 2000万永久额度"
-    },
-    {
-      "name": "Kimi",
-      "text": "TokenHub体验包共享池 · 以控制台为准"
-    },
-    {
-      "name": "Qwen 百炼",
-      "text": "多模态3模型各1M · 12/15·17·21到期"
-    }
-  ],
+  "updated_at": "2026-12-13T20:07:34.832062+08:00",
+  "updated_at_text": "12月13日 20:07",
   "source": "muse-subscription-status"
 }
