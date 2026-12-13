@@ -1,15 +1,15 @@
 {
-  "remaining_pct": 67,
-  "used_pct": 33,
+  "remaining_pct": 64,
+  "used_pct": 36,
   "plan": "free",
   "has_subscription": false,
   "reset_at": "2026-12-18T07:36:00+08:00",
   "reset_text": "12月18日 周五 07:36",
-  "reset_in_days": 4.69,
+  "reset_in_days": 4.57,
   "bonus_used_pct": 1.0,
   "bonus_tokens_left_b": 29.0,
   "bonus_tokens_left_text": "290亿+",
-  "updated_at": "2026-12-13T14:56:11.090999+08:00",
-  "updated_at_text": "12月13日 14:56",
+  "updated_at": "2026-12-13T17:56:04.795489+08:00",
+  "updated_at_text": "12月13日 17:56",
   "source": "muse-subscription-status"
 }
